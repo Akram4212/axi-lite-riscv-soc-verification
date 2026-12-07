@@ -4,6 +4,8 @@ A verification-focused SystemVerilog project that integrates a five-stage RV32I 
 
 The project includes block-level cocotb verification, full-SoC firmware execution, Verilator assertions and coverage, and a reproducible RISC-V firmware build flow.
 
+To run the complete regression after installing the [requirements](#requirements), use `make regression_all`. The [verification plan](docs/verification_plan.md) documents protocol checks and expected firmware-visible results, including the timer interrupt and status-clear tests.
+
 ## Project Status
 
 The first complete platform milestone includes:
